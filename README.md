@@ -1,3 +1,5 @@
+## I make websites, I build software, and I solve problems.
+
 ## Tech Stack
 
 ![Rust](https://img.shields.io/badge/Rust-555555?style=flat&logo=rust&logoColor=FF8C00)
@@ -11,5 +13,3 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat&logo=electron&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white)
-
-
