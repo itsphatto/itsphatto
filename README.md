@@ -1,4 +1,4 @@
-## I make websites, I build software, and I solve problems.
+## I make websites, I build software, and I solve problems maybe.
 
 ## Tech Stack
 
